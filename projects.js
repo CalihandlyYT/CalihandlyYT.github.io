@@ -81,26 +81,6 @@ SITE.projects = [
     }
   },
   {
-    "name": "ThinkGram",
-    "category": "app",
-    "short": "Свой мессенджер: Android-клиент, MTProto-сервер и Telegram-бот.",
-    "description": "Форк Android-клиента + сервер Teamgram (MTProto) + бот, который выдаёт номера и продаёт звёзды за Telegram Stars. Отдельно — десктоп/веб-версия на базе Telegram Web A с Tauri-сборкой в .exe.",
-    "tags": [
-      "Android",
-      "MTProto",
-      "React",
-      "Tauri",
-      "Docker"
-    ],
-    "status": "abandoned",
-    "year": 2026,
-    "links": {
-      "github": "",
-      "telegram": "https://t.me/thinkgram_official_bot",
-      "demo": ""
-    }
-  },
-  {
     "name": "ThinkLoader",
     "category": "app",
     "short": "Сайдлоадинг для iPhone и iPad: SideStore, LiveContainer или любой IPA в пару кликов.",
