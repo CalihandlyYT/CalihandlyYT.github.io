@@ -1,5 +1,28 @@
 [
   {
+    "name": "ThinkGram 2.0",
+    "category": "app",
+    "short": "Свой Telegram: собственный MTProto-сервер, клиенты под все платформы, звёзды и подарки.",
+    "description": "Полностью своя экосистема мессенджера. Сервер — форк Opengram (C#/.NET 9): набор микросервисов в Docker (MongoDB, Redis, RabbitMQ, MinIO), личные чаты, группы, каналы, секретные чаты, звонки, боты, Stars и подарки. Клиенты Telegram для Android, Desktop, Web и iOS (сборка .ipa через GitHub Actions) перенастроены на свой сервер скриптом, который прописывает адрес и RSA-ключ. Плюс бот @thinkgramauth_bot (коды входа и магазин верификации и номеров за Telegram Stars) и админка для 125 своих подарков.",
+    "tags": [
+      "C#",
+      ".NET",
+      "MTProto",
+      "Docker",
+      "MongoDB",
+      "Node.js",
+      "Android",
+      "iOS"
+    ],
+    "status": "active",
+    "year": 2026,
+    "links": {
+      "github": "",
+      "telegram": "https://t.me/thinkgramauth_bot",
+      "demo": ""
+    }
+  },
+  {
     "name": "Spark",
     "category": "app",
     "short": "Свой мессенджер со сквозным шифрованием, звонками и Android-приложением.",
