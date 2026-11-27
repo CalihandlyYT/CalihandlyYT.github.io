@@ -36,7 +36,7 @@ SITE.projects = [
       "PWA",
       "Android"
     ],
-    "status": "wip",
+    "status": "active",
     "year": 2026,
     "links": {
       "github": "",
